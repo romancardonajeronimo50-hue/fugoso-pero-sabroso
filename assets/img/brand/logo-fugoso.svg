@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" role="img" aria-labelledby="title desc">
+<title id="title">Fugoso pero Sabroso</title>
+<desc id="desc">Monograma circular con llama y tenedor.</desc>
+<defs>
+  <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+    <stop offset="0%" stop-color="#ff7a18"/>
+    <stop offset="100%" stop-color="#ff2d55"/>
+  </linearGradient>
+</defs>
+<rect width="220" height="220" rx="48" fill="#0c0b10"/>
+<circle cx="110" cy="110" r="72" fill="none" stroke="url(#g)" stroke-width="12"/>
+<path d="M112 50c18 18 27 33 27 49 0 20-14 36-29 36s-29-13-29-29c0-13 7-25 16-38 5 10 7 17 7 23 0 10-5 18-12 25 17-4 28-18 28-33 0-8-3-19-8-33Z" fill="url(#g)"/>
+<path d="M81 156h58" stroke="#ffe7cc" stroke-width="10" stroke-linecap="round"/>
+<path d="M94 143v26M110 143v26M126 143v26" stroke="#ffe7cc" stroke-width="8" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Fugoso pero Sabroso: restaurante web de cocina rápida e italiana con estética cinematográfica, menú interactivo, galería inmersiva y formulario de reservas."
+  />
+  <title>Fugoso pero Sabroso</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="icon" type="image/svg+xml" href="assets/img/brand/logo-fugoso.svg" />
+  <meta name="theme-color" content="#0b0a0f" />
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <div class="ambient ambient--one" aria-hidden="true"></div>
+  <div class="ambient ambient--two" aria-hidden="true"></div>
+  <div class="film-grain" aria-hidden="true"></div>
+
+  <div class="site-shell">
+    <header class="topbar" id="inicio">
+      <a href="#inicio" class="brand" aria-label="Ir al inicio de Fugoso pero Sabroso">
+        <img src="assets/img/brand/logo-fugoso.svg" alt="Logo de Fugoso pero Sabroso" class="brand__logo" />
+        <div>
+          <strong>Fugoso pero Sabroso</strong>
+          <small>Fast food italiano con alma nocturna</small>
+        </div>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="navToggle"
+        aria-label="Abrir navegación"
+        aria-controls="mainNav"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" id="mainNav" aria-label="Navegación principal">
+        <a href="#menu">Menú</a>
+        <a href="#experiencia">Experiencia</a>
+        <a href="#galeria">Galería</a>
+        <a href="#reservas">Reservas</a>
+      </nav>
+    </header>
+
+    <main id="contenido">
+      <section class="hero reveal" data-reveal>
+        <div class="hero__backdrop"></div>
+
+        <div class="hero__content">
+          <span class="eyebrow">Cocina rápida • Horno • Noche • Fuego</span>
+          <h1>Una vitrina gastronómica con energía de película.</h1>
+          <p>
+            Fugoso pero Sabroso mezcla pizzas de horno, burgers contundentes y pastas italianas
+            en una puesta visual envolvente: luz cálida, brillo teatral, contrastes intensos y
+            una composición completamente simétrica.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#menu" class="btn btn--primary">Explorar menú</a>
+            <a href="#reservas" class="btn btn--ghost">Reservar experiencia</a>
+          </div>
+
+          <ul class="hero__pills" aria-label="Características principales">
+            <li>Menú realista y escalable</li>
+            <li>Galería local dentro del proyecto</li>
+            <li>Interacciones visuales sin backend</li>
+          </ul>
+        </div>
+
+        <aside class="hero-panel glass reveal" data-reveal>
+          <div class="hero-panel__top">
+            <span class="status-dot"></span>
+            <p>Servicio activo</p>
+          </div>
+
+          <h2>Panel Fugoso</h2>
+
+          <div class="hero-stats">
+            <article>
+              <strong id="statProducts">0</strong>
+              <span>Platos firma</span>
+            </article>
+            <article>
+              <strong id="statCategories">0</strong>
+              <span>Familias del menú</span>
+            </article>
+            <article>
+              <strong id="statFeatured">0</strong>
+              <span>Favoritos guardados</span>
+            </article>
+          </div>
+
+          <div class="hero-callout">
+            <p>
+              Dirección visual: tonos ember, crema tostada, verde albahaca y negros profundos.
+              Resultado: una experiencia premium, rápida y cinematográfica.
+            </p>
+          </div>
+        </aside>
+      </section>
+
+      <section class="section section--tight reveal" data-reveal>
+        <div class="section__header section__header--centered">
+          <div>
+            <span class="eyebrow">Concepto de marca</span>
+            <h2>Ritmo veloz, composición elegante y sabor italiano contundente.</h2>
+          </div>
+        </div>
+
+        <div class="concept-grid">
+          <article class="concept-card glass">
+            <span class="concept-card__index">01</span>
+            <h3>Fast casual premium</h3>
+            <p>
+              Cada bloque fue replanteado para comunicar servicio ágil sin perder presencia de marca,
+              volumen visual ni intención gastronómica.
+            </p>
+          </article>
+
+          <article class="concept-card glass">
+            <span class="concept-card__index">02</span>
+            <h3>Simetría cinematográfica</h3>
+            <p>
+              El layout usa ejes claros, tarjetas equilibradas, jerarquía nítida y luces ambientales
+              que envuelven la interfaz con sensación de gran producción.
+            </p>
+          </article>
+
+          <article class="concept-card glass">
+            <span class="concept-card__index">03</span>
+            <h3>Material visual integrado</h3>
+            <p>
+              Las fotografías fueron integradas localmente para que el proyecto quede más sólido,
+              presentable y profesional al comprimirlo o moverlo de equipo.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section reveal" id="menu" data-reveal>
+        <div class="section__header section__header--split">
+          <div>
+            <span class="eyebrow">Menú interactivo</span>
+            <h2>Explora la carta principal</h2>
+            <p>
+              Busca por nombre, filtra por categoría y abre cada plato para ver ingredientes,
+              perfil de sabor y enfoque del producto.
+            </p>
+          </div>
+
+          <div class="menu-tools glass">
+            <label for="searchInput" class="visually-hidden">Buscar platos</label>
+            <input
+              type="search"
+              id="searchInput"
+              placeholder="Buscar pizza, burger, pasta o combo..."
+              autocomplete="off"
+            />
+
+            <select id="categoryFilter" aria-label="Filtrar por categoría del menú">
+              <option value="all">Todas las categorías</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="chips" id="chipContainer" aria-label="Filtros rápidos"></div>
+
+        <div class="menu-summary glass">
+          <div>
+            <span class="menu-summary__label">Selección personal</span>
+            <strong id="favoriteCount">0 platos</strong>
+          </div>
+          <p>
+            Guarda tus favoritos y usa la ventana de detalle para revisar cada propuesta de la casa.
+          </p>
+        </div>
+
+        <div class="cards-grid" id="cardsGrid" aria-live="polite"></div>
+        <p class="empty-state hidden" id="emptyState" role="status">
+          No encontramos coincidencias. Prueba con otro término o cambia el filtro.
+        </p>
+      </section>
+
+      <section class="section section--accent reveal" id="experiencia" data-reveal>
+        <div class="experience-layout">
+          <figure class="experience-media glass">
+            <img
+              src="assets/img/gallery/storefront.webp"
+              alt="Fachada cálida de un restaurante estilo pizzería por la noche"
+            />
+          </figure>
+
+          <div class="experience-copy">
+            <span class="eyebrow">Experiencia de marca</span>
+            <h2>Un restaurante pensado para antojo, foto, noche y repetición.</h2>
+            <p>
+              El proyecto ahora transmite una identidad clara: energía urbana, cocina italiana,
+              brillo cálido, fondos profundos, texturas de cristal y una narrativa visual más madura.
+            </p>
+
+            <div class="experience-points">
+              <article class="glass">
+                <h3>Luces envolventes</h3>
+                <p>Capas de resplandor, granulado sutil y acentos ámbar para sensación de cine.</p>
+              </article>
+
+              <article class="glass">
+                <h3>Arquitectura escalable</h3>
+                <p>Contenido desacoplado en módulo JS para cambiar platos sin romper la interfaz.</p>
+              </article>
+
+              <article class="glass">
+                <h3>Lectura más fuerte</h3>
+                <p>Tipografía refinada, contraste alto y ritmo visual más limpio en desktop y móvil.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="galeria" data-reveal>
+        <div class="section__header section__header--centered">
+          <div>
+            <span class="eyebrow">Galería inmersiva</span>
+            <h2>Composición visual con foco en fuego, mesa y producto.</h2>
+          </div>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-card gallery-card--wide glass">
+            <img
+              src="assets/img/gallery/feast.webp"
+              alt="Mesa con platos y comida rápida en un ambiente cálido"
+            />
+            <figcaption>
+              <strong>Noche de mesa compartida</strong>
+              <span>El proyecto ahora respira ambiente real y no maqueta genérica.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card glass">
+            <img
+              src="assets/img/gallery/pizza-close.webp"
+              alt="Pizza italiana en primer plano"
+            />
+            <figcaption>
+              <strong>Pizza</strong>
+              <span>Textura, color y protagonismo.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card glass">
+            <img
+              src="assets/img/gallery/burger-close.webp"
+              alt="Hamburguesa gourmet en primer plano"
+            />
+            <figcaption>
+              <strong>Burger</strong>
+              <span>Volumen visual y contraste.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card glass">
+            <img
+              src="assets/img/gallery/pasta-close.webp"
+              alt="Pasta servida en mesa con iluminación cálida"
+            />
+            <figcaption>
+              <strong>Pasta</strong>
+              <span>Movimiento, brillo y detalle.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section reveal" id="reservas" data-reveal>
+        <div class="section__header section__header--split">
+          <div>
+            <span class="eyebrow">Reservas y pedidos</span>
+            <h2>Formulario listo para conectar con tu canal real.</h2>
+            <p>
+              Se dejó una base clara para capturar solicitudes de mesa, pick-up o evento privado,
+              con validación visual y mensajes consistentes.
+            </p>
+          </div>
+
+          <div class="booking-cards">
+            <article class="booking-card glass">
+              <span>Mesa</span>
+              <strong>Ambiente nocturno</strong>
+              <p>Ideal para cenas, reuniones rápidas y salidas con estética premium.</p>
+            </article>
+            <article class="booking-card glass">
+              <span>Pick-up</span>
+              <strong>Salida ágil</strong>
+              <p>Diseñado para encajar con una operación de comida rápida sin perder identidad.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="contact-layout">
+          <form class="contact-form glass" id="contactForm" novalidate>
+            <div class="form-row two-columns">
+              <div>
+                <label for="name">Nombre</label>
+                <input type="text" id="name" name="name" placeholder="Tu nombre" />
+                <small class="error" id="errorName" aria-live="polite"></small>
+              </div>
+
+              <div>
+                <label for="phone">Teléfono</label>
+                <input type="tel" id="phone" name="phone" placeholder="3001234567" />
+                <small class="error" id="errorPhone" aria-live="polite"></small>
+              </div>
+            </div>
+
+            <div class="form-row two-columns">
+              <div>
+                <label for="email">Correo</label>
+                <input type="email" id="email" name="email" placeholder="nombre@correo.com" />
+                <small class="error" id="errorEmail" aria-live="polite"></small>
+              </div>
+
+              <div>
+                <label for="experienceType">Tipo de solicitud</label>
+                <select id="experienceType" name="experienceType">
+                  <option value="">Selecciona una opción</option>
+                  <option value="mesa">Reserva de mesa</option>
+                  <option value="pick-up">Recoger en local</option>
+                  <option value="evento">Evento privado</option>
+                </select>
+                <small class="error" id="errorExperienceType" aria-live="polite"></small>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <label for="message">Mensaje</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="Cuéntanos fecha, cantidad de personas o el pedido que deseas preparar"
+              ></textarea>
+              <small class="error" id="errorMessage" aria-live="polite"></small>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full">Enviar solicitud</button>
+            <p class="form-success hidden" id="formSuccess" role="status">
+              Solicitud registrada correctamente. Ya puedes conectar este formulario con tu canal real.
+            </p>
+          </form>
+
+          <aside class="contact-panel glass">
+            <span class="eyebrow">Dirección visual</span>
+            <h3>Qué quedó fortalecido internamente</h3>
+            <ul>
+              <li>Datos del menú separados del render principal.</li>
+              <li>Rutas de imágenes locales dentro del proyecto comprimido.</li>
+              <li>Validaciones de formulario más claras.</li>
+              <li>Animaciones discretas con soporte para accesibilidad.</li>
+              <li>README y créditos actualizados para entrega formal.</li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer reveal" data-reveal>
+      <div>
+        <strong>Fugoso pero Sabroso</strong>
+        <p>Restaurante web rediseñado con enfoque premium, rápido e italiano.</p>
+      </div>
+
+      <div>
+        <span>Creadores</span>
+        <p>Jeronimo Román Cardona · Juan Esteban Rendo Arroyave · Juan Jose Villamil</p>
+      </div>
+
+      <div>
+        <span>Entrega</span>
+        <p>Proyecto estático listo para abrir localmente y seguir escalando.</p>
+      </div>
+    </footer>
+  </div>
+
+  <dialog class="modal" id="detailModal" aria-labelledby="modalTitle">
+    <button type="button" class="modal__close" id="closeModal" aria-label="Cerrar detalle">×</button>
+    <div class="modal__content" id="modalContent"></div>
+  </dialog>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
